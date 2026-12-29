@@ -16,6 +16,6 @@ daily_min_temperatures.csv: daily minimum temperatures in Melbourne, 1981–1990
 
 3. Compare with a baseline that predicts tomorrow’s temperature as equal to today’s. (2 marks)
 
-**Written question**: What is the vanishing gradient problem, and how do LSTM and GRU reduce it?
+**Written question** : What is the vanishing gradient problem, and how do LSTM and GRU reduce it?
 
 **Target**: at least 70% test accuracy in Part A(Sentiment Analysis), and a lower MAE than the baseline in Part B (Temperature Forecasting).
